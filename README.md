@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  ParcelRoute is a Flask and MySQL web application for last-mile logistics and parcel tracking. It securely reads existing database records using parameterized SQL, featuring strict tracking number validation, phone number masking, and automated unit testing via an in-memory SQLite environment.
+  ParcelRoute is a Flask and MySQL web application designed for last-mile logistics and parcel tracking. Built with a service-oriented architecture, it safely reads existing database records using parameterized queries, featuring tracking validation, receiver phone masking, and automated testing.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  A dedicated repository for practicing Python programming and developing language proficiency.
+  This project is a dedicated repository for Python practice as outlined in the project documentation.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  CampusCopilot AI is a centralized academic workspace built with Next.js, React, and Tailwind CSS for university IT students. It consolidates course module management, assignment task tracking, and context-aware study assistance for debugging and technical concepts into a single platform.
+  CampusCopilot AI is a centralized academic workspace for university IT students. Built with Next.js and Tailwind CSS, it consolidates context-aware study assistance, course module management, and assignment deadline tracking into a single interface to streamline academic workflows.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Neon AI Tic-Tac-Toe is a responsive, cyberpunk-themed web application built with Python and Streamlit. It features configurable personalities with dynamic commentary, custom dark neon styling, secure runtime API key handling, and an automated offline fallback mode for uninterrupted gameplay.
+  Built with Python and Streamlit, this responsive 3x3 arcade game features a cyberpunk neon UI, customizable personality commentary styles, secure API key management, and an automated offline fallback mode for continuous play.
 </p>
 
 <p>
