@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  ParcelRoute is a Flask and MySQL web application designed for logistics and last-mile parcel tracking. Featuring a layered architecture and parameterized PyMySQL queries, the read-only application safely processes tracking requests while handling input validation, credential security, and sensitive data masking.
+  ParcelRoute is a Flask and MySQL web application designed for last-mile parcel tracking. It securely queries existing logistics database records using parameterized SQL, featuring input validation, phone masking, automated testing, and transparent handling of source data quality issues.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built with Next.js and Tailwind CSS, it streamlines student workflows by unifying course-specific study assistance, module management, and academic task tracking into a single platform.
+  Software project by Shehroz Sultani.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Neon AI Tic-Tac-Toe is a responsive arcade-style web game developed with Python and Streamlit. It features a custom dark neon UI, dynamic commentary personalities, secure runtime API key management, and an automated offline move system for uninterrupted gameplay.
+  This web-based arcade Tic-Tac-Toe game is built with Python and Streamlit, featuring a cyberpunk-themed neon interface. It provides responsive gameplay, customizable opponent commentary styles, secure runtime API key handling, and an automated offline fallback mode.
 </p>
 
 <p>
