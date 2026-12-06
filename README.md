@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  ParcelRoute is a Flask and MySQL web application designed for last-mile parcel tracking. It securely queries existing logistics database records using parameterized SQL, featuring input validation, phone masking, automated testing, and transparent handling of source data quality issues.
+  Software project by Shehroz Sultani.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  This repository is dedicated to Python programming practice.
+  Software project by Shehroz Sultani.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  This web-based arcade Tic-Tac-Toe game is built with Python and Streamlit, featuring a cyberpunk-themed neon interface. It provides responsive gameplay, customizable opponent commentary styles, secure runtime API key handling, and an automated offline fallback mode.
+  Software project by Shehroz Sultani.
 </p>
 
 <p>
