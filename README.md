@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  This responsive, cyberpunk-themed Tic-Tac-Toe web application is built using Python and Streamlit. It features an interactive grid layout, selectable opponent commentary personalities, secure runtime API key handling, and an automated offline move backup mechanism to ensure uninterrupted gameplay.
 </p>
 
 <p>
