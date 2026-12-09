@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  ParcelRoute is a Flask and MySQL web application built for last-mile parcel logistics. It currently enables secure, read-only parcel tracking featuring input validation, automated unit testing, phone data masking, and logic designed to handle source database quality issues gracefully.
+  ParcelRoute is a read-only Flask and MySQL web application designed for logistics and last-mile parcel routing. It features a secure parcel tracking system that validates tracking numbers, masks sensitive receiver phone numbers, and safely executes parameterized database queries.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  A repository dedicated to Python programming practice.
+  This repository is dedicated to Python programming practice.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built using Next.js and Tailwind CSS, the platform combines subject-specific academic support, course module management, and assignment deadline tracking into a single interface to enhance study efficiency.
+  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built with Next.js and Tailwind CSS, it combines context-aware learning assistance, course module management, and task tracking to streamline study workflows within a single interface.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  This web application is a futuristic, dark-themed 3x3 Tic-Tac-Toe game built using Python and Streamlit. It features custom CSS arcade styling, configurable opponent personalities with distinct commentary styles, secure runtime key management, and an offline backup mode for seamless gameplay.
+  Built with Python and Streamlit, this futuristic arcade-style Tic-Tac-Toe web application features a cyberpunk-themed dark UI, customizable opponent personalities with distinct commentary styles, secure API key handling, and an automated offline fallback system for uninterrupted gameplay.
 </p>
 
 <p>
