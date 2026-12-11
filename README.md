@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  ParcelRoute is a Flask and MySQL web application designed for logistics and last-mile parcel tracking. It securely queries an existing relational database to provide real-time parcel tracking, featuring input validation, phone number masking, parameterized SQL queries, and automated unit testing.
+  ParcelRoute is a Flask and MySQL web application built for last-mile parcel logistics. It features secure, read-only parcel tracking with parameterized queries, strict input validation, masked phone numbers, automated SQLite testing, and configurable SSL support for hosted databases.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  This repository serves as a dedicated workspace for Python programming practice and experimentation.
+  This repository serves as a dedicated space for Python programming practice.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built with Next.js and Tailwind CSS, the platform combines subject-specific learning assistance, course module organization, and task tracking into a unified interface to streamline study workflows.
+  Software project by Shehroz Sultani.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Built with Python and Streamlit, this web application offers a futuristic Tic-Tac-Toe experience featuring a responsive cyberpunk UI. It incorporates dynamic opponent personalities for commentary, secure runtime API key management, and an automated offline fallback mechanism for uninterrupted gameplay.
+  Built with Python and Streamlit, Neon AI Tic-Tac-Toe is a futuristic arcade game featuring a cyberpunk dark-mode UI. Players can compete against customizable opponent personalities with unique commentary styles, supported by dynamic API integration and an automated offline fallback mode.
 </p>
 
 <p>
