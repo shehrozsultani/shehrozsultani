@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  ParcelRoute is a Flask and MySQL web application built for last-mile parcel logistics. It features secure, read-only parcel tracking with parameterized queries, strict input validation, masked phone numbers, automated SQLite testing, and configurable SSL support for hosted databases.
+  ParcelRoute is a Flask and MySQL web application for logistics and last-mile parcel routing. It securely reads from an existing database to enable parcel tracking, incorporating strict input validation, masked receiver phone numbers, and automated test coverage.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  This repository serves as a dedicated space for Python programming practice.
+  A code repository dedicated to Python programming practice.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  CampusCopilot AI is an academic workspace for university IT students that combines course module management, task tracking, and context-aware study assistance into a single platform. It provides tailored technical explanations, debugging help, and programming guidance based on selected course modules.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Built with Python and Streamlit, Neon AI Tic-Tac-Toe is a futuristic arcade game featuring a cyberpunk dark-mode UI. Players can compete against customizable opponent personalities with unique commentary styles, supported by dynamic API integration and an automated offline fallback mode.
+  Neon AI Tic-Tac-Toe is a responsive web application built with Python and Streamlit featuring a cyberpunk neon grid design. It offers customizable opponent personalities, secure API key handling, and an offline backup mode to ensure smooth gameplay across all devices.
 </p>
 
 <p>
