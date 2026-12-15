@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  This repository serves as a workspace dedicated to Python programming practice.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  This web application is a futuristic, cyberpunk-themed Tic-Tac-Toe game built using Python and Streamlit. It features a responsive layout, customizable opponent personalities with distinct commentary styles, secure runtime API key configuration, and an offline backup mode for continuous play.
 </p>
 
 <p>
