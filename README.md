@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  This repository serves as a workspace dedicated to Python programming practice.
+  Software project by Shehroz Sultani.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built with Next.js and Tailwind CSS, it integrates context-aware academic assistance, dynamic course module management, and task tracking into a single interface to streamline student workflows.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  This web application is a futuristic, cyberpunk-themed Tic-Tac-Toe game built using Python and Streamlit. It features a responsive layout, customizable opponent personalities with distinct commentary styles, secure runtime API key configuration, and an offline backup mode for continuous play.
+  Software project by Shehroz Sultani.
 </p>
 
 <p>
