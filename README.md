@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built with Next.js and Tailwind CSS, it integrates context-aware academic assistance, dynamic course module management, and task tracking into a single interface to streamline student workflows.
+  CampusCopilot AI is a centralized academic workspace built with Next.js and Tailwind CSS that integrates course module management, task tracking, and context-aware assistance to help university IT students streamline coursework, understand technical concepts, and manage assignments efficiently.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  Built with Python and Streamlit, this arcade-style Tic-Tac-Toe application features a responsive cyberpunk neon interface, customizable opponent personalities using Google AI Studio integration, secure runtime API key handling, and an offline random-move fallback mechanism for continuous play.
 </p>
 
 <p>
