@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  ParcelRoute is a Flask and MySQL web application built for logistics and last-mile parcel routing. It securely queries an existing database to support real-time parcel tracking, incorporating input validation, phone number masking, parameterized SQL queries, and an automated testing suite.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  A dedicated repository used for Python programming practice.
+  This repository serves as a dedicated space for Python programming practice.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built with Next.js and Tailwind CSS, it combines course module management, academic task tracking, and subject-specific learning assistance into a unified platform to streamline student workflows.
+  CampusCopilot AI is a centralized academic workspace for university IT students built with Next.js, React, and Tailwind CSS. It combines context-aware academic assistance, course module management, and task tracking into a single interface to streamline student workflows.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Neon Tic-Tac-Toe is a responsive, arcade-style web application built with Python and Streamlit. It features dynamic computer personalities with unique commentary styles, a cyberpunk neon dark theme, secure runtime API key handling, and an automated offline fallback mode for continuous gameplay.
+  Neon Tic-Tac-Toe is a responsive, cyberpunk-themed web application built with Python and Streamlit. It features selectable opponent personalities, custom CSS grid styling, secure runtime API key handling, and an automated offline fallback mode for continuous gameplay on desktop and mobile screens.
 </p>
 
 <p>
