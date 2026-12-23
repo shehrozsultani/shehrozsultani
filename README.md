@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  ParcelRoute is a Flask and MySQL web application built for logistics and last-mile parcel routing. It securely queries an existing database to support real-time parcel tracking, incorporating input validation, phone number masking, parameterized SQL queries, and an automated testing suite.
+  ParcelRoute is a read-only Flask and MySQL web application for last-mile parcel tracking. It securely queries an existing logistics database using parameterized SQL, input validation, and receiver phone masking, supported by automated testing using an in-memory SQLite environment.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  This repository serves as a dedicated space for Python programming practice.
+  A dedicated repository designed for practicing Python programming.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  CampusCopilot AI is a centralized academic workspace for university IT students built with Next.js, React, and Tailwind CSS. It combines context-aware academic assistance, course module management, and task tracking into a single interface to streamline student workflows.
+  CampusCopilot AI is a centralized academic workspace tailored for university IT students. Built with Next.js and Tailwind CSS, it integrates context-aware academic assistance, course module management, and task tracking to help students learn technical concepts, debug code, and organize semester workloads.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Neon Tic-Tac-Toe is a responsive, cyberpunk-themed web application built with Python and Streamlit. It features selectable opponent personalities, custom CSS grid styling, secure runtime API key handling, and an automated offline fallback mode for continuous gameplay on desktop and mobile screens.
+  Built with Python and Streamlit, this responsive Tic-Tac-Toe web application features a cyberpunk neon interface and dynamic opponent personalities. Powered by the Google AI Studio SDK with an automated offline fallback mechanism, it provides interactive strategic gameplay across mobile and desktop devices.
 </p>
 
 <p>
