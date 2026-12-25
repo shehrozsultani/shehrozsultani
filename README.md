@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  ParcelRoute is a Flask and MySQL web application for logistics and last-mile parcel routing. It provides secure, read-only parcel tracking using parameterized queries, input validation, and phone number masking, backed by a service-layer architecture and automated unit testing.
+  ParcelRoute is a Flask and MySQL web application for logistics and last-mile parcel routing. It integrates with existing databases to provide secure, read-only parcel tracking featuring input validation, parameterized SQL queries, masked customer data, and automated unit testing.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  This repository serves as a workspace dedicated to Python programming practice.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built with Next.js and Tailwind CSS, the platform combines subject-specific technical guidance, programming debugging assistance, course module management, and task deadline tracking within a unified dashboard.
 </p>
 
 <p>
