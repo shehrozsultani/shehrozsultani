@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  ParcelRoute is a Flask and MySQL web application for logistics and last-mile parcel routing. It integrates with existing databases to provide secure, read-only parcel tracking featuring input validation, parameterized SQL queries, masked customer data, and automated unit testing.
+  ParcelRoute is a Flask and MySQL web application designed for last-mile parcel routing and logistics. The application features secure, read-only parcel tracking using parameterized SQL queries, input validation, and flexible database configuration supporting both local and hosted MySQL environments.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  This repository serves as a workspace dedicated to Python programming practice.
+  A repository dedicated to Python programming practice.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built with Next.js and Tailwind CSS, the platform combines subject-specific technical guidance, programming debugging assistance, course module management, and task deadline tracking within a unified dashboard.
+  CampusCopilot AI is a centralized academic workspace for university IT students that combines course module management, task tracking, and subject-specific learning support into a single interface, helping users manage workloads, understand technical concepts, and debug code efficiently.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  Neon AI Tic-Tac-Toe is a responsive web application built with Python, Streamlit, and custom CSS. It offers an arcade-style game featuring a cyberpunk theme, selectable opponent personalities, secure API key configuration, and an automated offline fallback mode for uninterrupted gameplay.
 </p>
 
 <p>
