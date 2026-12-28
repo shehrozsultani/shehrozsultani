@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  A code repository dedicated to practicing Python programming.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built with Next.js and Tailwind CSS, it integrates subject-specific learning assistance, course module organization, and task tracking into a single platform to streamline student workflows.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  Neon AI Tic-Tac-Toe is a responsive, cyberpunk-themed arcade game built with Python and Streamlit. It features selectable opponent personalities, dark neon styling via custom CSS, secure runtime API key configuration, and an automated offline backup mode for uninterrupted gameplay across devices.
 </p>
 
 <p>
