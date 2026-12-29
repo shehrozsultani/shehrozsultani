@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Software project by Shehroz Sultani.
+  ParcelRoute is a Flask and MySQL web application for logistics and last-mile parcel routing. It securely reads existing database records to provide real-data parcel tracking, featuring input validation, parameterized SQL queries, masked sensitive fields, and automated unit testing.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  A code repository dedicated to practicing Python programming.
+  A Python repository created for programming practice and general code development.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built with Next.js and Tailwind CSS, it integrates subject-specific learning assistance, course module organization, and task tracking into a single platform to streamline student workflows.
+  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built using Next.js and Tailwind CSS, the application integrates context-aware academic assistance, course module management, and task tracking to help students streamline workflows, manage assignments, and understand complex technical concepts.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Neon AI Tic-Tac-Toe is a responsive, cyberpunk-themed arcade game built with Python and Streamlit. It features selectable opponent personalities, dark neon styling via custom CSS, secure runtime API key configuration, and an automated offline backup mode for uninterrupted gameplay across devices.
+  Neon AI Tic-Tac-Toe is a responsive web-based arcade game built with Python and Streamlit. Powered by Google AI Studio, it features customizable game personalities, a cyberpunk dark-themed UI, secure API key entry, and an automated offline move fallback system.
 </p>
 
 <p>
