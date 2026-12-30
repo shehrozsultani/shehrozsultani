@@ -91,7 +91,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  ParcelRoute is a Flask and MySQL web application for logistics and last-mile parcel routing. It securely reads existing database records to provide real-data parcel tracking, featuring input validation, parameterized SQL queries, masked sensitive fields, and automated unit testing.
+  ParcelRoute is a Flask and MySQL web application for last-mile parcel tracking and logistics. It provides a secure, read-only interface to query existing delivery databases, utilizing a layered service architecture, parameterized SQL queries, strict input validation, and automated testing.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  A Python repository created for programming practice and general code development.
+  A repository dedicated to Python practice.
 </p>
 
 <p>
@@ -167,7 +167,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  CampusCopilot AI is a centralized academic workspace designed for university IT students. Built using Next.js and Tailwind CSS, the application integrates context-aware academic assistance, course module management, and task tracking to help students streamline workflows, manage assignments, and understand complex technical concepts.
+  CampusCopilot AI is a centralized academic workspace built with Next.js and Tailwind CSS for university IT students. The platform consolidates context-aware study support, course module organization, and assignment tracking into a single interface to streamline academic workflows.
 </p>
 
 <p>
@@ -195,7 +195,7 @@ I enjoy learning by building real projects, experimenting with modern technologi
 </h3>
 
 <p>
-  Neon AI Tic-Tac-Toe is a responsive web-based arcade game built with Python and Streamlit. Powered by Google AI Studio, it features customizable game personalities, a cyberpunk dark-themed UI, secure API key entry, and an automated offline move fallback system.
+  Neon AI Tic-Tac-Toe is a responsive, arcade-style game built with Python and Streamlit. Featuring a cyberpunk dark-themed UI, it offers dynamic opponent personalities with distinct commentary styles, secure API key handling, and an automated offline fallback mode.
 </p>
 
 <p>
